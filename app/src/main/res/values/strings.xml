@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">弱水四键降噪卡片</string>
+    <string name="widget_label">ROSE ANC</string>
+    <string name="accessibility_description">用于代点 ROSELINK / 弱水时砂 app 内的普通、通透、风噪和降噪模式按钮。</string>
+</resources>

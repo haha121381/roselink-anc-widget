@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="弱水四键降噪卡片"
+            android:textColor="@color/text"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="无障碍服务：未启用"
+            android:textColor="@color/text"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:lineSpacingExtra="4dp"
+            android:text="使用方法：\n\n1. 打开 ROSELINK，手动进到降噪模式选择页，看清楚四个按钮分别叫什么。\n2. 点下面的按钮进入系统无障碍设置，启用「弱水四键降噪卡片」。\n3. 回桌面长按空白处添加小组件。\n4. 卡片四个键：普通模式 / 通透模式 / 风噪模式 / 降噪模式。\n\n实现方式是无障碍代点。卡片高亮只表示最后一次点击，不读取耳机的真实实时状态。"
+            android:textColor="@color/text"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btn_enable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="打开无障碍设置"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_test_normal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="测试切到普通模式"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_test_anc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="测试切到降噪模式"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+
+</ScrollView>

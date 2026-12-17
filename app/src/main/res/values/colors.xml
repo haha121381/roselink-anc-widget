@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F3EFE7</color>
+    <color name="card">#FFFDF8</color>
+    <color name="stroke">#D8CDB8</color>
+    <color name="text">#20242B</color>
+    <color name="muted">#747A84</color>
+    <color name="button">#20242B</color>
+    <color name="button_text">#FFFFFF</color>
+    <color name="active">#F1B44C</color>
+    <color name="active_text">#20242B</color>
+</resources>
